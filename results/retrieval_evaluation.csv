@@ -1,0 +1,19 @@
+question,gold_document,recall,reciprocal_rank
+"Why is StandardScaler used during data preprocessing, and what happens to the mean and standard deviation of the scaled features?",8.3. Preprocessing data — scikit-learn 1.10.0 documentation,1,1.0
+"When does the cost complexity pruning process stop, and which node is selected for pruning?",1.10. Decision Trees — scikit-learn 1.10.0 documentation,1,0.5
+What are the three essential methods that a custom PyTorch Dataset class must implement?,Tensors — PyTorch Tutorials 2.16.0+cu132 documentation,0,0.0
+What are the three dimensions of the hidden states output by a Transformer model?,Introduction · Hugging Face,1,1.0
+Why is Bayesian Ridge Regression considered more robust to ill-posed problems compared to Ordinary Least Squares?,1.1. Linear Models — scikit-learn 1.10.0 documentation,0,0.0
+Why are non-linear activation functions like ReLU used between linear layers in a neural network?,Datasets & DataLoaders — PyTorch Tutorials 2.16.0+cu132 documentation,0,0.0
+Why is it important to choose a model checkpoint that is suitable for the intended NLP task?,Using pretrained models · Hugging Face,1,0.2
+How is the importance of a feature determined in an individual decision tree?,"1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking — scikit-learn 1.10.0 documentation",1,0.3333333333333333
+Why might we want to disable gradient tracking in PyTorch?,Build the Neural Network — PyTorch Tutorials 2.16.0+cu132 documentation,0,0.0
+"Why is subword tokenization useful, and how does it help reduce unknown tokens while keeping vocabulary size small?",Tokenizers · Hugging Face,1,1.0
+Which Hugging Face libraries are covered in the course?,Automatic Differentiation with torch.autograd — PyTorch Tutorials 2.16.0+cu132 documentation,0,0.0
+What are the main characteristics of Large Language Models?,Introduction · Hugging Face,1,0.5
+"What are tensors used for in PyTorch, and what hardware can they run on?",Introduction · Hugging Face,0,0.0
+Why are support vectors important in Support Vector Machines?,1.4. Support Vector Machines — scikit-learn 1.10.0 documentation,1,1.0
+How does the nearest neighbors algorithm make predictions for a new data point?,1.6. Nearest Neighbors — scikit-learn 1.10.0 documentation,1,1.0
+What is the naive assumption made by Naive Bayes algorithms?,1.9. Naive Bayes — scikit-learn 1.10.0 documentation,1,1.0
+What are the main steps involved in training a neural network?,Neural Networks — PyTorch Tutorials 2.16.0+cu132 documentation,1,1.0
+How does sharing a model on the Hugging Face Hub help the machine learning community?,The Hugging Face Hub · Hugging Face,1,1.0
