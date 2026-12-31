@@ -20,7 +20,10 @@ RESULTS_DIR = BASE_DIR / "results"
 # 2. Load environment variables
 # --------------------------------
 
-ENV_PATH = BASE_DIR.parent / ".env"
+ENV_PATH = BASE_DIR / ".env"
+
+if not ENV_PATH.exists():
+    ENV_PATH = BASE_DIR.parent / ".env"
 
 load_dotenv(ENV_PATH)
 
